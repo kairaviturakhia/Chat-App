@@ -1,0 +1,6 @@
+django
+django-jazzmin
+pillow
+django-cleanup
+django-htmx
+channels[daphne]
